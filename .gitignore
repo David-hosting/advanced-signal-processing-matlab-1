@@ -1,0 +1,6 @@
+# MATLAB autosave files
+*.asv
+*.m~
+
+# Office lock files
+~$*
